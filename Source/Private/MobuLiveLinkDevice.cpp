@@ -454,7 +454,7 @@ void FMobuLiveLink::FbxRetrieveV4(FBFbxObject* pFbxObject, kFbxObjectStore pStor
 
 	// Sample rate index
 	const int32 CurrentSampleIndex = pFbxObject->FieldReadI();
-	if (CurrentSampleIndex > 0 && CurrentSampleIndex < SampleOptions.Num())
+	if (CurrentSampleIndex >= 0 && CurrentSampleIndex < SampleOptions.Num())
 	{
 		CurrentSampleRate = SampleOptions[CurrentSampleIndex].Value;
 		UpdateSampleRate();
